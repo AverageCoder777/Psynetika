@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Animations;
 
 //Скрипты
 [RequireComponent(typeof(PlayerDynSettings))]
@@ -32,6 +33,7 @@ public class PlayerController : MonoBehaviour
 
     #endregion
     #region Publlic Fields
+    public PlayerAnimationEvents AnimEvents {get; private set;}
     public bool IsVisibleToEnemies => isVisibleToEnemies;
     public SpellController SpellController => spellController;
     public PlayerMoving Movement => movement;
@@ -61,6 +63,8 @@ public class PlayerController : MonoBehaviour
     {
         settings = Resources.Load<PlayerStaticSettings>("PlayerDefaultSettings");
         status = GetComponent<PlayerDynSettings>();
+        AnimEvents = GetComponentInChildren<PlayerAnimationEvents>();
+        Debug.Log("Anim Events установлен в Controller: " + AnimEvents);
         playerActions = GetComponent<PlayerActions>();
         movement = GetComponent<PlayerMoving>();
         attack = GetComponent<PlayerAttack>();
@@ -110,6 +114,11 @@ public class PlayerController : MonoBehaviour
     private void OnDied(PlayerCharacterType type)
     {
         PlayerSM.ChangeState(DyingState);
+    }
+
+    public void OnAttackAnimationEnded()
+    {
+        
     }
 
     private void OnInteractPerformed()
