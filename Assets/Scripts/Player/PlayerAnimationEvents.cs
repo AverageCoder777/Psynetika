@@ -9,6 +9,7 @@ public class PlayerAnimationEvents : MonoBehaviour
     // Этот метод вызывается напрямую из Animation Event на клипе
     public void OnAttackAnimationEnd()
     {
+        Debug.Log("Конец атаки инвокнут из визуала");
         AttackAnimationEnded?.Invoke();
     }
 }

@@ -34,7 +34,6 @@ public class HittingState : GroundedStates
     {
         base.Enter();
         charManager.ActiveAnimator.SetBool("attackEnded", true);
-        player.AnimEvents.AttackAnimationEnded += OnAttackAnimationEnd;
         if (Time.time - lastHitTime > settings.combat.comboResetTime)
         {
             comboCount = 0;
@@ -82,16 +81,15 @@ public class HittingState : GroundedStates
                 charManager.ActiveAnimator.SetBool("Attack " + comboCount, false);
             }
         }
-
-        if (animEnded)
+        else
         {
-            if (attackRequested)
-            {
-                StartNewSwing(isFirstSwing: false);
-                return;
-            }
-
             stateMachine.ChangeState(player.IdleState);
+        }
+
+        if (attackRequested)
+        {
+            StartNewSwing(isFirstSwing: false);
+            return;
         }
     }
 
@@ -106,12 +104,10 @@ public class HittingState : GroundedStates
         base.Exit();
         hitElapsed = 0f;
         hitCompleted = false;
-        animEnded = false;
         shooted = false;
         meleeHitDone = false;
         attackRequested = false;
         empoweredSwing = null;
-        player.AnimEvents.AttackAnimationEnded -= OnAttackAnimationEnd;
         charManager.ActiveAnimator.SetBool("attackEnded", true);
         charManager.ActiveAnimator.SetBool("Attack " + comboCount, false);
     }
@@ -243,10 +239,5 @@ public class HittingState : GroundedStates
         float clipLength = clips[0].clip.length;
         if (clipLength <= 0f) return;
         animator.SetFloat("Attack Speed", clipLength / timeOfOneHit);
-    }
-    private void OnAttackAnimationEnd()
-    {
-        Debug.Log("Событие конца атаки вызвано в стейте");
-        animEnded = true;
     }
 }
