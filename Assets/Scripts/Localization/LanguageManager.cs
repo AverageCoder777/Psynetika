@@ -24,6 +24,11 @@ public static class LanguageManager
     public static string GetText(string textRu, string textEn)
         => currentLanguage == Language.Ru ? textRu : textEn;
 
+    public static void ToggleLanguage()
+    {
+        CurrentLanguage = currentLanguage == Language.Ru ? Language.En : Language.Ru;
+    }
+
     // Для быстрого переключения из инспектора через Context Menu
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void Reset()
