@@ -1,10 +1,11 @@
+using TMPro;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
-[AddComponentMenu("Dialogues/Language Switcher")]
+[AddComponentMenu("Localization/Language Switcher")]
 public class LanguageSwitcher : MonoBehaviour
 {
     [SerializeField] private LanguageManager.Language currentLanguage = LanguageManager.Language.Ru;
+    [SerializeField] private TMP_Text buttonLabel;
 
     private void OnValidate()
     {
@@ -19,15 +20,28 @@ public class LanguageSwitcher : MonoBehaviour
         LanguageManager.CurrentLanguage = currentLanguage;
     }
 
-    private void Update()
+    private void OnEnable()
     {
-        if (Keyboard.current != null && Keyboard.current.f1Key.wasPressedThisFrame)
+        LanguageManager.OnLanguageChanged += HandleLanguageChanged;
+        HandleLanguageChanged(LanguageManager.CurrentLanguage);
+    }
+
+    private void OnDisable()
+    {
+        LanguageManager.OnLanguageChanged -= HandleLanguageChanged;
+    }
+
+    private void HandleLanguageChanged(LanguageManager.Language lang)
+    {
+        currentLanguage = lang;
+
+        if (buttonLabel != null)
         {
-            ToggleLanguage();
+            buttonLabel.text = lang == LanguageManager.Language.Ru ? "RU" : "EN";
         }
     }
 
-    [ContextMenu("Toggle Language (F1)")]
+    [ContextMenu("Toggle Language")]
     public void ToggleLanguage()
     {
         currentLanguage = currentLanguage == LanguageManager.Language.Ru
