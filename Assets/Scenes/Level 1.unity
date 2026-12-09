@@ -6649,6 +6649,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3116586264612457873, guid: f86d22109a99c0046a613c32c3c2fa1c, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3993918438491633109, guid: f86d22109a99c0046a613c32c3c2fa1c, type: 3}
       propertyPath: m_SortingLayer
       value: 0
