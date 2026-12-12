@@ -1,0 +1,6422 @@
+fileFormatVersion: 2
+guid: 97be03e6ed2cee44ba1910e30e8367dc
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
+  importerVersion: 2
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 1
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 100
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationMethod: 0
+    spriteTessellationDetail: -1
+    spriteGeometrySubdivision: 0
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  previousAsepriteImporterSettings:
+    fileImportMode: 1
+    importHiddenLayers: 0
+    layerImportMode: 0
+    defaultPivotSpace: 0
+    defaultPivotAlignment: 7
+    customPivotPosition: {x: 0.5, y: 0.5}
+    mosaicPadding: 4
+    spritePadding: 0
+    generateModelPrefab: 1
+    generateAnimationClips: 1
+    addSortingGroup: 1
+    addShadowCasters: 0
+    generateIndividualEvents: 1
+    generateSpriteAtlas: 1
+  asepriteImporterSettings:
+    fileImportMode: 1
+    importHiddenLayers: 0
+    layerImportMode: 0
+    defaultPivotSpace: 0
+    defaultPivotAlignment: 7
+    customPivotPosition: {x: 0.5, y: 0.5}
+    mosaicPadding: 4
+    spritePadding: 0
+    generateModelPrefab: 1
+    generateAnimationClips: 1
+    addSortingGroup: 1
+    addShadowCasters: 0
+    generateIndividualEvents: 1
+    generateSpriteAtlas: 1
+  platformSettingsDirtyTick: 0
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+  animatedSpriteImportData:
+  - name: Layer
+    originalName: 
+    pivot: {x: 0.5, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 6270
+      height: 1488
+    spriteID: 333719486cf54524fb9c69070f783184
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 4}
+  - name: Layer 30
+    originalName: 
+    pivot: {x: 0.5002433, y: -0.90277773}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 1500
+      width: 6165
+      height: 360
+    spriteID: b31a8dcedc971024cbf731b1a535d199
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 1500}
+  - name: Layer 31
+    originalName: 
+    pivot: {x: 0.50008106, y: -16.2}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 2520
+      width: 6171
+      height: 20
+    spriteID: 4cbee75fa3027174483c341192148aa4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 2520}
+  - name: Layer 56
+    originalName: 
+    pivot: {x: 7.8191485, y: -0.90410954}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7768
+      y: 4
+      width: 376
+      height: 365
+    spriteID: 96d5ac54f8e57eb4488e8750110cef3f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7768, y: 4}
+  - name: Layer 32
+    originalName: 
+    pivot: {x: 0.49142855, y: -1.573991}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 2289
+      width: 4550
+      height: 223
+    spriteID: 58c11d5eca21f9f4481d62da2c657f4a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 2289}
+  - name: Layer 53
+    originalName: 
+    pivot: {x: 2.5573392, y: -1.5625}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6282
+      y: 610
+      width: 872
+      height: 224
+    spriteID: bcd8353ffdaeb0c44b674aa1ea8ccdc0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6282, y: 610}
+  - name: Layer 54
+    originalName: 
+    pivot: {x: 0.42055893, y: -0.8474576}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 1868
+      width: 5117
+      height: 413
+    spriteID: bf3e0d04464079c47a5137462b96ccfb
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 1868}
+  - name: Layer 50
+    originalName: 
+    pivot: {x: 1.4858757, y: -8.775001}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7085
+      y: 1010
+      width: 885
+      height: 40
+    spriteID: 1129a6918b29e1a40aecc72ce99e05ee
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7085, y: 1010}
+  - name: Layer 51
+    originalName: 
+    pivot: {x: 1.4853274, y: -1.5511111}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7264
+      y: 1500
+      width: 886
+      height: 225
+    spriteID: 12c3399e2f766b549bf6a28365bbc59d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7264, y: 1500}
+  - name: Layer 49
+    originalName: 
+    pivot: {x: 2.514, y: -1.7688442}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7632
+      y: 2030
+      width: 500
+      height: 199
+    spriteID: cafdf45be763a584ca801952cf56e3cd
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7632, y: 2030}
+  - name: Layer 44
+    originalName: 
+    pivot: {x: 0.39560434, y: -1.573991}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7169
+      y: 2030
+      width: 455
+      height: 223
+    spriteID: b9001e7c7a979f54ead062e1fcde0752
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7169, y: 2030}
+  - name: Layer 45
+    originalName: 
+    pivot: {x: 0.45361987, y: -8.162791}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6282
+      y: 1431
+      width: 884
+      height: 43
+    spriteID: e85307a5462f0834ab21246fcf67e919
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6282, y: 1431}
+  - name: Layer 46
+    originalName: 
+    pivot: {x: 0.27961162, y: -3.4752476}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6278
+      y: 2178
+      width: 515
+      height: 101
+    spriteID: 372ed176b32238c46af767b82aeef52b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6278, y: 2178}
+  - name: Layer 47
+    originalName: 
+    pivot: {x: 0.44925883, y: -1.8770053}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6282
+      y: 1073
+      width: 877
+      height: 187
+    spriteID: 96d124b1c238aa642ad01075c2e7f5df
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6282, y: 1073}
+  - name: Layer 48
+    originalName: 
+    pivot: {x: 0.24531259, y: -1.7075472}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5630
+      y: 2030
+      width: 640
+      height: 212
+    spriteID: e94e0753ae8110241bc07ec6a5c1b1e2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5630, y: 2030}
+  - name: Layer 41
+    originalName: 
+    pivot: {x: -0.58371055, y: -4.2804875}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7264
+      y: 1733
+      width: 884
+      height: 82
+    spriteID: 8f0be1f3f16903748be69369fe743463
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7264, y: 1733}
+  - name: Layer 40
+    originalName: 
+    pivot: {x: -3.6504416, y: -1.8000001}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6578
+      y: 2289
+      width: 226
+      height: 205
+    spriteID: b2f15a89ab1a1b443a92daec9c64cbae
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6578, y: 2289}
+  - name: Layer 42
+    originalName: 
+    pivot: {x: -0.58371055, y: -1.573991}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7175
+      y: 379
+      width: 884
+      height: 223
+    spriteID: 1827bb818593c6743aa9a41755b35146
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7175, y: 379}
+  - name: Layer 43
+    originalName: 
+    pivot: {x: -0.58371055, y: -1.6175115}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7162
+      y: 610
+      width: 884
+      height: 217
+    spriteID: c4034e40234c85b488a484646d21f469
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7162, y: 610}
+  - name: Layer 36
+    originalName: 
+    pivot: {x: -1.6146894, y: -1.573991}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6282
+      y: 379
+      width: 885
+      height: 223
+    spriteID: 17c9f2e91619d924ca07c79b06ab512e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6282, y: 379}
+  - name: Layer 52
+    originalName: 
+    pivot: {x: -4.0231485, y: -5.169014}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5129
+      y: 2188
+      width: 432
+      height: 71
+    spriteID: 3ea3031b3176b474da7ef9496fd91949
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5129, y: 2188}
+  - name: Layer 37
+    originalName: 
+    pivot: {x: -1.6206114, y: -2.5071428}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6278
+      y: 2030
+      width: 883
+      height: 140
+    spriteID: eac1af6f57525ca4a83a592386e12105
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6278, y: 2030}
+  - name: Layer 38
+    originalName: 
+    pivot: {x: -2.8394418, y: -2.3493977}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4562
+      y: 2289
+      width: 573
+      height: 166
+    spriteID: 1c67e7fa989b24945ba442d7f9d36e19
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4562, y: 2289}
+  - name: Layer 39
+    originalName: 
+    pivot: {x: -1.9106919, y: -1.573991}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6282
+      y: 842
+      width: 795
+      height: 223
+    spriteID: 5e20a36892531da4cbdf04283f5f31a0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6282, y: 842}
+  - name: Layer 33
+    originalName: 
+    pivot: {x: -7.061662, y: -1.7772021}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6197
+      y: 2289
+      width: 373
+      height: 193
+    spriteID: 90bee4ff20b758549bbba5ef261473ab
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6197, y: 2289}
+  - name: Layer 34
+    originalName: 
+    pivot: {x: -5.225152, y: -1.0705128}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5129
+      y: 1868
+      width: 493
+      height: 312
+    spriteID: b3570f7d09ff00149969a2098ff0f1a5
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5129, y: 1868}
+  - name: Layer 35
+    originalName: 
+    pivot: {x: -27.97619, y: -1.3888888}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 2548
+      width: 84
+      height: 252
+    spriteID: 8d642ce1dfc122940a28ff0148d8a3e0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 2548}
+  - name: Layer 1
+    originalName: 
+    pivot: {x: 2.3203993, y: -4.193939}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7167
+      y: 1073
+      width: 902
+      height: 165
+    spriteID: 0f551bc5e5ee32c499b9e7a5225fde38
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7167, y: 1073}
+  - name: walls
+    originalName: 
+    pivot: {x: -0.8887861, y: -2.450893}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6177
+      y: 1500
+      width: 1079
+      height: 224
+    spriteID: 1e003e0227b39ec499f8e429939e431e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6177, y: 1500}
+  - name: 'poster 7 '
+    originalName: 
+    pivot: {x: -29.611109, y: -29.086958}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8097
+      y: 2237
+      width: 36
+      height: 23
+    spriteID: ce0d6677417c9364d87f619d665f0bf2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8097, y: 2237}
+  - name: poster 1
+    originalName: 
+    pivot: {x: -66.50001, y: -33.1}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8112
+      y: 1220
+      width: 16
+      height: 20
+    spriteID: fe03805a749c59f418a8c3732c3b6345
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8112, y: 1220}
+  - name: poster 2
+    originalName: 
+    pivot: {x: -56.473686, y: -27.083334}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6151
+      y: 2371
+      width: 19
+      height: 24
+    spriteID: 3b3a466cf573d354faa0fdfddf352120
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6151, y: 2371}
+  - name: poster 3
+    originalName: 
+    pivot: {x: -58.05264, y: -23.607141}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7141
+      y: 2178
+      width: 19
+      height: 28
+    spriteID: a9ebeac6a38265645970c714913767a1
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7141, y: 2178}
+  - name: poster 4
+    originalName: 
+    pivot: {x: -58.89473, y: -32.9}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6547
+      y: 2490
+      width: 19
+      height: 20
+    spriteID: 79865f738e8a2514c811b1f26f76a85c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6547, y: 2490}
+  - name: poster 5
+    originalName: 
+    pivot: {x: -78.28571, y: -38.235294}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8136
+      y: 1198
+      width: 14
+      height: 17
+    spriteID: aaeee907e272dfc43bdd93f7a77ef9b3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8136, y: 1198}
+  - name: poster 6
+    originalName: 
+    pivot: {x: -66.17647, y: -29.136362}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5118
+      y: 2463
+      width: 17
+      height: 22
+    spriteID: ea3df4a3b19d66940901114ac8de4267
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5118, y: 2463}
+  - name: shade door
+    originalName: 
+    pivot: {x: -10.679611, y: -10.126985}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8054
+      y: 702
+      width: 103
+      height: 63
+    spriteID: e958c8cfd0cdf0b4e8f743f7b28706cd
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8054, y: 702}
+  - name: wires on walls
+    originalName: 
+    pivot: {x: -1.0078818, y: -4.7633586}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6538
+      y: 1868
+      width: 1015
+      height: 131
+    spriteID: fafb68a6d14f1da42bb9fdcfa0dca9eb
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6538, y: 1868}
+  - name: door
+    originalName: 
+    pivot: {x: -55.142857, y: -12.857143}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8165
+      y: 702
+      width: 21
+      height: 49
+    spriteID: ad4236b126c29e944817edfd2d43e394
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8165, y: 702}
+  - name: Layer 15
+    originalName: 
+    pivot: {x: -49.30769, y: -15.219512}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8141
+      y: 773
+      width: 39
+      height: 41
+    spriteID: ca86981daa0cbe0498c2aabdeb5fcb66
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8141, y: 773}
+  - name: door konec room
+    originalName: 
+    pivot: {x: -37.56863, y: -11.923077}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5569
+      y: 2188
+      width: 51
+      height: 52
+    spriteID: c6d48a3c363b7cd44a614d7928cca70d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5569, y: 2188}
+  - name: table vozle door
+    originalName: 
+    pivot: {x: -143.49998, y: -82.75}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6960
+      y: 2266
+      width: 8
+      height: 8
+    spriteID: f86f07cb49ae4864fa9cc0c18a28ef09
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6960, y: 2266}
+  - name: exit tablet
+    originalName: 
+    pivot: {x: -78.87499, y: -72.666664}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8141
+      y: 822
+      width: 24
+      height: 9
+    spriteID: 4716c34feb7967f47a54709acf9de9a5
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8141, y: 822}
+  - name: exit
+    originalName: 
+    pivot: {x: -99.78948, y: -131.2}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7141
+      y: 2246
+      width: 19
+      height: 5
+    spriteID: 6b6eded3c42bdc748a4a084f6c55d5a8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7141, y: 2246}
+  - name: Layer 18
+    originalName: 
+    pivot: {x: -49.999996, y: -20.735294}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8146
+      y: 1823
+      width: 37
+      height: 34
+    spriteID: b819edf20505c68498d656735f38914b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8146, y: 1823}
+  - name: Layer 19
+    originalName: 
+    pivot: {x: -103.16667, y: -37.42105}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8136
+      y: 1119
+      width: 18
+      height: 19
+    spriteID: a6d6ea29907b4fc44a8478c8c81964dc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8136, y: 1119}
+  - name: Layer 20
+    originalName: 
+    pivot: {x: -11.042683, y: -15.866666}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7978
+      y: 1010
+      width: 164
+      height: 45
+    spriteID: 8596a72682c1d8742bd3da52b2dd9fe0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7978, y: 1010}
+  - name: Layer 21
+    originalName: 
+    pivot: {x: -23.35443, y: -11.74138}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8054
+      y: 773
+      width: 79
+      height: 58
+    spriteID: 2ee5e13a09d954347a8e93ff396cb6cb
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8054, y: 773}
+  - name: Layer 22
+    originalName: 
+    pivot: {x: -14.937499, y: -5.252101}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8042
+      y: 1868
+      width: 128
+      height: 119
+    spriteID: 3737b3a297c5f8b4e97cb8f881f4e96d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8042, y: 1868}
+  - name: prilavok
+    originalName: 
+    pivot: {x: -5.7010875, y: -20.633331}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7954
+      y: 1823
+      width: 184
+      height: 30
+    spriteID: ac29aec8994b8204fb481c7e91838994
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7954, y: 1823}
+  - name: back prilavok
+    originalName: 
+    pivot: {x: -6.092486, y: -34.555553}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6979
+      y: 2259
+      width: 173
+      height: 18
+    spriteID: 64824ecd5fdf80a4a85fafe94dc68d73
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6979, y: 2259}
+  - name: glass polki niz prilavok
+    originalName: 
+    pivot: {x: -6.092486, y: -69.11111}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4850
+      y: 2497
+      width: 173
+      height: 9
+    spriteID: cb5e34a7b8de30c46b300c13146c7c0f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4850, y: 2497}
+  - name: bad nyamiki :(
+    originalName: 
+    pivot: {x: -7.472222, y: -30.8}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8042
+      y: 1995
+      width: 144
+      height: 20
+    spriteID: aca6a5cbfac3a444d9d9239bcd8e8339
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8042, y: 1995}
+  - name: glass polki verh prilavok
+    originalName: 
+    pivot: {x: -6.092486, y: -70.111115}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7857
+      y: 2289
+      width: 173
+      height: 9
+    spriteID: 2a744b2e1af45454fb26602fab9a94b0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7857, y: 2289}
+  - name: bad nyamiki verh :(
+    originalName: 
+    pivot: {x: -8.727271, y: -28.090906}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8067
+      y: 379
+      width: 121
+      height: 22
+    spriteID: b3fa82b21cd0c8044aa41fb108680b25
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8067, y: 379}
+  - name: glass prilavok
+    originalName: 
+    pivot: {x: -8.170544, y: -34.555553}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5628
+      y: 2482
+      width: 129
+      height: 18
+    spriteID: 705a17e3144186c489767e953013212b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5628, y: 2482}
+  - name: windows
+    originalName: 
+    pivot: {x: -2.3883493, y: -6.3203883}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5628
+      y: 2371
+      width: 515
+      height: 103
+    spriteID: c7c8cd4c994a7f1469803633fd2f74c3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5628, y: 2371}
+  - name: shade under stoliki
+    originalName: 
+    pivot: {x: -4.7979455, y: -43.642857}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6197
+      y: 2490
+      width: 292
+      height: 14
+    spriteID: 0c750681250ae2e4abea0ae3a7cd02aa
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6197, y: 2490}
+  - name: stoliki
+    originalName: 
+    pivot: {x: -5.0142856, y: -16.621622}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4562
+      y: 2463
+      width: 280
+      height: 37
+    spriteID: b04369adc9aa3294dbb781447199ec70
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4562, y: 2463}
+  - name: shade stoliki
+    originalName: 
+    pivot: {x: -5.453846, y: -23.615385}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4850
+      y: 2463
+      width: 260
+      height: 26
+    spriteID: eb20379dd94944944aeb9072ec7be848
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4850, y: 2463}
+  - name: glass on floor (prilavok)
+    originalName: 
+    pivot: {x: -5.8611116, y: -61}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6578
+      y: 2502
+      width: 180
+      height: 10
+    spriteID: 9583d2f2147cb8c4db746e46bd758d14
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6578, y: 2502}
+  - name: shadow under mo
+    originalName: 
+    pivot: {x: -6.0882363, y: -8.3875}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6801
+      y: 2178
+      width: 170
+      height: 80
+    spriteID: 6288a37614d5f2e4d9156ccd194c6029
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6801, y: 2178}
+  - name: monitors
+    originalName: 
+    pivot: {x: -7.579709, y: -17.04878}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7174
+      y: 1431
+      width: 138
+      height: 41
+    spriteID: fee15ad9f17a9034da2b5d62009924e1
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7174, y: 1431}
+  - name: base
+    originalName: 
+    pivot: {x: 0.29228684, y: -1.6893733}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6282
+      y: 4
+      width: 1478
+      height: 367
+    spriteID: e9533d5e3ef459241a39337e578fa830
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6282, y: 4}
+  - name: back shadow
+    originalName: 
+    pivot: {x: -32.612907, y: -13.25}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8150
+      y: 1010
+      width: 31
+      height: 48
+    spriteID: 07a61ab3a607ed34fab557f634108bb9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8150, y: 1010}
+  - name: pattern
+    originalName: 
+    pivot: {x: -25.820517, y: -9.117647}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8129
+      y: 842
+      width: 39
+      height: 68
+    spriteID: afc4b12ddf66f274e98f0dce39b54c46
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8129, y: 842}
+  - name: base render
+    originalName: 
+    pivot: {x: -25.820517, y: -9.117647}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8129
+      y: 918
+      width: 39
+      height: 68
+    spriteID: 920044b7308e74d4a93725d0c5197544
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8129, y: 918}
+  - name: shitok
+    originalName: 
+    pivot: {x: -32.612907, y: -77.875}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6766
+      y: 2502
+      width: 31
+      height: 8
+    spriteID: b3410abbf6266ea4aa33b189f6a2147e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6766, y: 2502}
+  - name: 6 polka
+    originalName: 
+    pivot: {x: -32.612907, y: -213.33334}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8129
+      y: 994
+      width: 31
+      height: 3
+    spriteID: 206ca859643f30342aee624f48034735
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8129, y: 994}
+  - name: 5 polka Copy
+    originalName: 
+    pivot: {x: -32.612907, y: -215.66667}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6083
+      y: 2482
+      width: 31
+      height: 3
+    spriteID: b2c98154d936b4e47bf99ffabd0f8226
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6083, y: 2482}
+  - name: 4 polka Copy
+    originalName: 
+    pivot: {x: -32.612907, y: -218}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6122
+      y: 2482
+      width: 31
+      height: 3
+    spriteID: 0800bfbf7806a9048a58165d7d0ae2d6
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6122, y: 2482}
+  - name: wires
+    originalName: 
+    pivot: {x: -33.700005, y: -30.285713}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8156
+      y: 1764
+      width: 30
+      height: 21
+    spriteID: 72ce370f61c0a3c4285e691927ba80f2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8156, y: 1764}
+  - name: 3 polka Copy
+    originalName: 
+    pivot: {x: -32.612907, y: -220.33333}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5628
+      y: 2508
+      width: 31
+      height: 3
+    spriteID: 1490c025786be1c41935cceed892707c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5628, y: 2508}
+  - name: nyamik 2
+    originalName: 
+    pivot: {x: -34.93103, y: -73.55555}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8097
+      y: 2268
+      width: 29
+      height: 9
+    spriteID: f98a386317f1ac24f81f13aaa7fbf031
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8097, y: 2268}
+  - name: 2 polka Copy
+    originalName: 
+    pivot: {x: -32.612907, y: -222.66666}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5667
+      y: 2508
+      width: 31
+      height: 3
+    spriteID: fd74ca678d56588439bc653768f84f38
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5667, y: 2508}
+  - name: nyamik 1
+    originalName: 
+    pivot: {x: -40.559998, y: -83.625}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5088
+      y: 2497
+      width: 25
+      height: 8
+    spriteID: 31b536ebeaec0be4d8b62912bdebf302
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5088, y: 2497}
+  - name: 1 polka Copy
+    originalName: 
+    pivot: {x: -32.612907, y: -225}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5706
+      y: 2508
+      width: 31
+      height: 3
+    spriteID: 7e6f048fff23c3e44a5a1e14d486986c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5706, y: 2508}
+  - name: Layer 11
+    originalName: 
+    pivot: {x: -170.83334, y: -32.9}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6178
+      y: 2371
+      width: 6
+      height: 20
+    spriteID: 22328283c4c215b459c9d7c6d08bd7df
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6178, y: 2371}
+  - name: fonarik (corpus)
+    originalName: 
+    pivot: {x: -53.526306, y: -341}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8165
+      y: 759
+      width: 19
+      height: 2
+    spriteID: 7f46e37d87895fd4da1a401d68fa9e89
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8165, y: 759}
+  - name: glass
+    originalName: 
+    pivot: {x: -1.4766083, y: -2.3414633}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7325
+      y: 1268
+      width: 684
+      height: 205
+    spriteID: 8401b49cffdb9d64da35d5f55ed0c805
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7325, y: 1268}
+  - name: columns
+    originalName: 
+    pivot: {x: -2.7987418, y: -4.4214287}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5143
+      y: 2371
+      width: 477
+      height: 140
+    spriteID: e3356a91c7540ff4fb92ef1398989845
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5143, y: 2371}
+  - name: treshini on columns
+    originalName: 
+    pivot: {x: -2.8224099, y: -4.352113}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7561
+      y: 1868
+      width: 473
+      height: 142
+    spriteID: ca2cf44e4121be9408a2ce791f377b54
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7561, y: 1868}
+  - name: plakat 2
+    originalName: 
+    pivot: {x: -67.69999, y: -29.083334}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7141
+      y: 2214
+      width: 20
+      height: 24
+    spriteID: a5447946e234d0347932a5d646997d2d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7141, y: 2214}
+  - name: plakat 1
+    originalName: 
+    pivot: {x: -103.846146, y: -36.157894}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6176
+      y: 2450
+      width: 13
+      height: 19
+    spriteID: 70c4ea843e973794b8297acc898ee725
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6176, y: 2450}
+  - name: Layer 13
+    originalName: 
+    pivot: {x: -78.76472, y: -29.909088}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6151
+      y: 2450
+      width: 17
+      height: 22
+    spriteID: 676b9220fb77a6245b97ad7603ba1d5d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6151, y: 2450}
+  - name: Layer 14
+    originalName: 
+    pivot: {x: -83.68751, y: -35.65}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8136
+      y: 1146
+      width: 16
+      height: 20
+    spriteID: 890b7e3242331de4a91cca99e1d61be5
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8136, y: 1146}
+  - name: wires on columns
+    originalName: 
+    pivot: {x: -2.7987418, y: -51.833332}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5129
+      y: 2267
+      width: 477
+      height: 12
+    spriteID: d6a93fc3a2ed8bd448b33f5c1c0f143e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5129, y: 2267}
+  - name: warning lamp
+    originalName: 
+    pivot: {x: -3.0588236, y: -61.666668}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7169
+      y: 2261
+      width: 442
+      height: 12
+    spriteID: 5cead41392587df44851eaa75834f158
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7169, y: 2261}
+  - name: red light
+    originalName: 
+    pivot: {x: -2.943107, y: -27.148148}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7632
+      y: 2237
+      width: 457
+      height: 27
+    spriteID: 342c6aec45162bb41a6a17d031618943
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7632, y: 2237}
+  - name: tv1
+    originalName: 
+    pivot: {x: -64.57143, y: -32.526314}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8156
+      y: 1793
+      width: 28
+      height: 19
+    spriteID: 346fe536fc1f69743b12f59eb8bc456d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8156, y: 1793}
+  - name: Layer 16
+    originalName: 
+    pivot: {x: -74.583336, y: -36.17647}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6151
+      y: 2425
+      width: 24
+      height: 17
+    spriteID: 7ea818d579237c24dbb1662ea94f878c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6151, y: 2425}
+  - name: Layer 17
+    originalName: 
+    pivot: {x: -90.6, y: -48.846157}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8141
+      y: 2268
+      width: 20
+      height: 13
+    spriteID: 2ba1f23eb6696184fbe2b83bff977fad
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8141, y: 2268}
+  - name: Layer 17_1
+    originalName: 
+    pivot: {x: -95.31578, y: -46.285713}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5061
+      y: 2497
+      width: 19
+      height: 14
+    spriteID: 5439c4222ad8f4e45bbd4510afd6132d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5061, y: 2497}
+  - name: potolok
+    originalName: 
+    pivot: {x: -0.9652846, y: -58}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6812
+      y: 2289
+      width: 1037
+      height: 13
+    spriteID: 862f283ab94903d45b09facd5dac3202
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6812, y: 2289}
+  - name: wires (no razmitie)
+    originalName: 
+    pivot: {x: -0.9541107, y: -9.432432}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5143
+      y: 2289
+      width: 1046
+      height: 74
+    spriteID: 5f2c5706087df5549b3a827e8a60c918
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5143, y: 2289}
+  - name: wires razmitie
+    originalName: 
+    pivot: {x: -0.93945116, y: -8.567902}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6177
+      y: 1732
+      width: 1057
+      height: 81
+    spriteID: bc4d8940d99bac640b3d9097cf2c6857
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6177, y: 1732}
+  - name: Layer 25
+    originalName: 
+    pivot: {x: -1.9816424, y: -3.916129}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6282
+      y: 1268
+      width: 1035
+      height: 155
+    spriteID: 2ddbd54d6d7284e42a3a4a6ec1fec5cb
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6282, y: 1268}
+  - name: bricks wall
+    originalName: 
+    pivot: {x: -3.0058653, y: -27}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7264
+      y: 1823
+      width: 682
+      height: 23
+    spriteID: 01a66d3cb392fbd4a85f2149ff636067
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7264, y: 1823}
+  - name: floor and potolok
+    originalName: 
+    pivot: {x: -0.9671816, y: -3.775}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7085
+      y: 842
+      width: 1036
+      height: 160
+    spriteID: 6995641e0d079d54ca0538903fcbd040
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7085, y: 842}
+  - name: floor
+    originalName: 
+    pivot: {x: -0.956065, y: -30.2}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6177
+      y: 1821
+      width: 1047
+      height: 20
+    spriteID: 816feda4354e4e545bcdcb1237f37f05
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6177, y: 1821}
+  - name: tv1
+    originalName: 
+    pivot: {x: -50.882347, y: -26.565218}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8141
+      y: 2237
+      width: 34
+      height: 23
+    spriteID: 125f14d8efad43349bfa875989796470
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8141, y: 2237}
+  - name: Layer 16
+    originalName: 
+    pivot: {x: -59.551727, y: -27.347828}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8156
+      y: 1733
+      width: 29
+      height: 23
+    spriteID: 404fd0838fde0cd4e8c97e4307c97efc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8156, y: 1733}
+  - name: Layer 17
+    originalName: 
+    pivot: {x: -78.40909, y: -40.6}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5031
+      y: 2497
+      width: 22
+      height: 15
+    spriteID: 29ad18c43d33c384faf5f9bb49cbd0fd
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5031, y: 2497}
+  - name: Layer 5
+    originalName: 
+    pivot: {x: -1.608889, y: -5.3506494}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5630
+      y: 1868
+      width: 900
+      height: 154
+    spriteID: 67943840336863f4eb8db27bb48f7373
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5630, y: 1868}
+  - name: back
+    originalName: 
+    pivot: {x: -7.642384, y: -8.074766}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8017
+      y: 1268
+      width: 151
+      height: 107
+    spriteID: 9f5865f51b96bc640b1b00f1ab4910e2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8017, y: 1268}
+  - name: floor
+    originalName: 
+    pivot: {x: -7.642384, y: -144}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5765
+      y: 2482
+      width: 151
+      height: 6
+    spriteID: df3ce7ff40b3e5348abdda82d60e7b6c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5765, y: 2482}
+  - name: '
+
+      ventilation grille'
+    originalName: 
+    pivot: {x: -33.771427, y: -25.558823}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8077
+      y: 1178
+      width: 35
+      height: 34
+    spriteID: 1c8bd95e6269d9944b2763304f0430fc
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8077, y: 1178}
+  - name: eyes
+    originalName: 
+    pivot: {x: -8.676692, y: -10.357142}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8054
+      y: 610
+      width: 133
+      height: 84
+    spriteID: babbb786b5aa64042ab89393aaf206b8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8054, y: 610}
+  - name: matrass
+    originalName: 
+    pivot: {x: -33.315792, y: -173.8}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5569
+      y: 2248
+      width: 38
+      height: 5
+    spriteID: ce7f445a3443ca84da3c0406f70e264a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5569, y: 2248}
+  - name: table
+    originalName: 
+    pivot: {x: -29.07143, y: -48.222218}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6497
+      y: 2490
+      width: 42
+      height: 18
+    spriteID: 055ffb3cb07d277499e7006460fa729d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6497, y: 2490}
+  - name: monitor on table
+    originalName: 
+    pivot: {x: -76.68751, y: -55.375004}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8136
+      y: 1174
+      width: 16
+      height: 16
+    spriteID: 038b7145780916b4b90718acc717754c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8136, y: 1174}
+  - name: wires on table
+    originalName: 
+    pivot: {x: -53.260868, y: -24.083332}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7232
+      y: 1821
+      width: 23
+      height: 36
+    spriteID: 6012ee7573b32724c8fe9de16385fafe
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7232, y: 1821}
+  - name: light (palka)
+    originalName: 
+    pivot: {x: -208.16666, y: -68.15385}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5614
+      y: 2267
+      width: 6
+      height: 13
+    spriteID: 0a2f76c272f41be40bdb85b391981e7d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5614, y: 2267}
+  - name: lampochka
+    originalName: 
+    pivot: {x: -249.59996, y: -179.40001}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5615
+      y: 2248
+      width: 5
+      height: 5
+    spriteID: 9f7c9b906755381448b038e28424b350
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5615, y: 2248}
+  - name: papers
+    originalName: 
+    pivot: {x: -11.650484, y: -22.815788}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8077
+      y: 1073
+      width: 103
+      height: 38
+    spriteID: c3a3467d710fb384bb846ad2253f77f1
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8077, y: 1073}
+  - name: papers BRING IT PERED PLAYER
+    originalName: 
+    pivot: {x: -40.866665, y: -61.785713}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6151
+      y: 2403
+      width: 30
+      height: 14
+    spriteID: 1305ce352214670448f3cb3e337e2ae1
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6151, y: 2403}
+  - name: light ref
+    originalName: 
+    pivot: {x: -24.019606, y: -17.117645}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8077
+      y: 1119
+      width: 51
+      height: 51
+    spriteID: 5dc2239b1cd7b4f4591f34d27396f43a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8077, y: 1119}
+  - name: wires 3 layer
+    originalName: 
+    pivot: {x: -7.493507, y: -12.328768}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6979
+      y: 2178
+      width: 154
+      height: 73
+    spriteID: b44501844af26974680cffe2d8b342d7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6979, y: 2178}
+  - name: wires 2 layer
+    originalName: 
+    pivot: {x: -7.480519, y: -14.203125}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6969
+      y: 2310
+      width: 154
+      height: 64
+    spriteID: 4c09d5474f6774e4d8128ffdd85a14f4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6969, y: 2310}
+  - name: wires 1 layer
+    originalName: 
+    pivot: {x: -7.7650995, y: -12.148649}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6812
+      y: 2310
+      width: 149
+      height: 74
+    spriteID: fe59a204c8602184c93c559ec22f5d4c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6812, y: 2310}
+  - name: monitor
+    originalName: 
+    pivot: {x: -7.7066674, y: -8.633663}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8017
+      y: 1383
+      width: 150
+      height: 101
+    spriteID: a93d474d6c9c119429b510a930238724
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8017, y: 1383}
+  - name: wall right
+    originalName: 
+    pivot: {x: -186.28572, y: -7.6460176}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8178
+      y: 1868
+      width: 7
+      height: 113
+    spriteID: 7cade341952360b4c9a010ff1b118132
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8178, y: 1868}
+  - name: wall left
+    originalName: 
+    pivot: {x: -163.99998, y: -11.855264}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 7242
+      y: 1732
+      width: 7
+      height: 76
+    spriteID: 2bfd1d7d2271f8947bb1012378529e63
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 7242, y: 1732}
+  - name: potolok and shadow
+    originalName: 
+    pivot: {x: -7.642384, y: -138.71428}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 6801
+      y: 2266
+      width: 151
+      height: 7
+    spriteID: 61afaa335d5d57b4392de4b2411abc27
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 6801, y: 2266}
+  - name: potolok
+    originalName: 
+    pivot: {x: -7.642384, y: -194.2}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 5924
+      y: 2482
+      width: 151
+      height: 5
+    spriteID: bf64c0b0dc0d7bc4c84f7c93d3799d59
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 5924, y: 2482}
+  - name: Inu
+    originalName: 
+    pivot: {x: 103.2963, y: -9.5}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 8077
+      y: 1220
+      width: 27
+      height: 38
+    spriteID: 3d3bc69852027c14f90fc0327ce26a28
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 8077, y: 1220}
+  spriteSheetImportData: []
+  tileSetImportData: []
+  asepriteLayers:
+  - layerIndex: 0
+    uuid:
+      value0: 2515812103
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 0
+        y: 0
+        width: 6270
+        height: 1488
+      spriteId: 333719486cf54524fb9c69070f783184
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: -1
+  - layerIndex: 1
+    uuid:
+      value0: 2731624056
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Laborotory achivement room
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: -1
+  - layerIndex: 2
+    uuid:
+      value0: 2764250815
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 30
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 30
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 51
+        y: 325
+        width: 6165
+        height: 360
+      spriteId: b31a8dcedc971024cbf731b1a535d199
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 1
+  - layerIndex: 3
+    uuid:
+      value0: 2764250814
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 31
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 31
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 49
+        y: 324
+        width: 6171
+        height: 20
+      spriteId: 4cbee75fa3027174483c341192148aa4
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 1
+  - layerIndex: 4
+    uuid:
+      value0: 3766572437
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Group 9
+    layerFlags: 3
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 1
+  - layerIndex: 5
+    uuid:
+      value0: 75417732
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 56
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 56
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 195
+        y: 330
+        width: 376
+        height: 365
+      spriteId: 96d5ac54f8e57eb4488e8750110cef3f
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 4
+  - layerIndex: 6
+    uuid:
+      value0: 3570819864
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 55
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 1
+  - layerIndex: 7
+    uuid:
+      value0: 2960003383
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Group 3
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 1
+  - layerIndex: 8
+    uuid:
+      value0: 3529996364
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 32
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 32
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 899
+        y: 351
+        width: 4550
+        height: 223
+      spriteId: 58c11d5eca21f9f4481d62da2c657f4a
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 7
+  - layerIndex: 9
+    uuid:
+      value0: 2927266175
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Group 8
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 7
+  - layerIndex: 10
+    uuid:
+      value0: 942669133
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 53
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 53
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 905
+        y: 350
+        width: 872
+        height: 224
+      spriteId: bcd8353ffdaeb0c44b674aa1ea8ccdc0
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 9
+  - layerIndex: 11
+    uuid:
+      value0: 942669132
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 54
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 54
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 983
+        y: 350
+        width: 5117
+        height: 413
+      spriteId: bf3e0d04464079c47a5137462b96ccfb
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 9
+  - layerIndex: 12
+    uuid:
+      value0: 198382820
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Group 7
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 7
+  - layerIndex: 13
+    uuid:
+      value0: 3351045769
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 50
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 50
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 1820
+        y: 351
+        width: 885
+        height: 40
+      spriteId: 1129a6918b29e1a40aecc72ce99e05ee
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 12
+  - layerIndex: 14
+    uuid:
+      value0: 3351045768
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 51
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 51
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 1819
+        y: 349
+        width: 886
+        height: 225
+      spriteId: 12c3399e2f766b549bf6a28365bbc59d
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 12
+  - layerIndex: 15
+    uuid:
+      value0: 622162421
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 49
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 49
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 1878
+        y: 352
+        width: 500
+        height: 199
+      spriteId: cafdf45be763a584ca801952cf56e3cd
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 12
+  - layerIndex: 16
+    uuid:
+      value0: 1764466761
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Group 6
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 7
+  - layerIndex: 17
+    uuid:
+      value0: 781378245
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 44
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 44
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 2955
+        y: 351
+        width: 455
+        height: 223
+      spriteId: b9001e7c7a979f54ead062e1fcde0752
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 16
+  - layerIndex: 18
+    uuid:
+      value0: 781378244
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 45
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 45
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 2734
+        y: 351
+        width: 884
+        height: 43
+      spriteId: e85307a5462f0834ab21246fcf67e919
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 16
+  - layerIndex: 19
+    uuid:
+      value0: 781378243
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 46
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 46
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 2991
+        y: 351
+        width: 515
+        height: 101
+      spriteId: 372ed176b32238c46af767b82aeef52b
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 16
+  - layerIndex: 20
+    uuid:
+      value0: 781378242
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 47
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 47
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 2741
+        y: 351
+        width: 877
+        height: 187
+      spriteId: 96d124b1c238aa642ad01075c2e7f5df
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 16
+  - layerIndex: 21
+    uuid:
+      value0: 781378257
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 48
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 48
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 2978
+        y: 362
+        width: 640
+        height: 212
+      spriteId: e94e0753ae8110241bc07ec6a5c1b1e2
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 16
+  - layerIndex: 22
+    uuid:
+      value0: 3330550702
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Group 5
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 7
+  - layerIndex: 23
+    uuid:
+      value0: 2047581603
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 41
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 41
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 3651
+        y: 351
+        width: 884
+        height: 82
+      spriteId: 8f0be1f3f16903748be69369fe743463
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 22
+  - layerIndex: 24
+    uuid:
+      value0: 2047581604
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 40
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 40
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 3960
+        y: 369
+        width: 226
+        height: 205
+      spriteId: b2f15a89ab1a1b443a92daec9c64cbae
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 22
+  - layerIndex: 25
+    uuid:
+      value0: 2047581602
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 42
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 42
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 3651
+        y: 351
+        width: 884
+        height: 223
+      spriteId: 1827bb818593c6743aa9a41755b35146
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 22
+  - layerIndex: 26
+    uuid:
+      value0: 2047581601
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 43
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 43
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 3651
+        y: 351
+        width: 884
+        height: 217
+      spriteId: c4034e40234c85b488a484646d21f469
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 22
+  - layerIndex: 27
+    uuid:
+      value0: 601667347
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Group 4
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 7
+  - layerIndex: 28
+    uuid:
+      value0: 284483132
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 36
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 36
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4564
+        y: 351
+        width: 885
+        height: 223
+      spriteId: 17c9f2e91619d924ca07c79b06ab512e
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 27
+  - layerIndex: 29
+    uuid:
+      value0: 3772881378
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 52
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 52
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4873
+        y: 367
+        width: 432
+        height: 71
+      spriteId: 3ea3031b3176b474da7ef9496fd91949
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 27
+  - layerIndex: 30
+    uuid:
+      value0: 284483131
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 37
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 37
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4566
+        y: 351
+        width: 883
+        height: 140
+      spriteId: eac1af6f57525ca4a83a592386e12105
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 27
+  - layerIndex: 31
+    uuid:
+      value0: 284483146
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 38
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 38
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4762
+        y: 390
+        width: 573
+        height: 166
+      spriteId: 1c67e7fa989b24945ba442d7f9d36e19
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 27
+  - layerIndex: 32
+    uuid:
+      value0: 284483145
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 39
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 39
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4654
+        y: 351
+        width: 795
+        height: 223
+      spriteId: 5e20a36892531da4cbdf04283f5f31a0
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 27
+  - layerIndex: 33
+    uuid:
+      value0: 2764250812
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 33
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 33
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 5769
+        y: 343
+        width: 373
+        height: 193
+      spriteId: 90bee4ff20b758549bbba5ef261473ab
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 1
+  - layerIndex: 34
+    uuid:
+      value0: 2764250811
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 34
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 34
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 5711
+        y: 334
+        width: 493
+        height: 312
+      spriteId: b3570f7d09ff00149969a2098ff0f1a5
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 1
+  - layerIndex: 35
+    uuid:
+      value0: 2764250810
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 35
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 35
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 5485
+        y: 350
+        width: 84
+        height: 252
+      spriteId: 8d642ce1dfc122940a28ff0148d8a3e0
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 1
+  - layerIndex: 36
+    uuid:
+      value0: 2780308984
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: NonSolid
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: -1
+  - layerIndex: 37
+    uuid:
+      value0: 1158602859
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 1
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 1
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 1042
+        y: 692
+        width: 902
+        height: 165
+      spriteId: 0f551bc5e5ee32c499b9e7a5225fde38
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 36
+  - layerIndex: 42
+    uuid:
+      value0: 1686402996
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Second plan
+    layerFlags: 3
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 36
+  - layerIndex: 43
+    uuid:
+      value0: 3311686538
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Walls
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 42
+  - layerIndex: 44
+    uuid:
+      value0: 573531732
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: walls
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: walls
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4094
+        y: 549
+        width: 1079
+        height: 224
+      spriteId: 1e003e0227b39ec499f8e429939e431e
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 43
+  - layerIndex: 45
+    uuid:
+      value0: 137476688
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: posters (prilavok)
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 43
+  - layerIndex: 46
+    uuid:
+      value0: 4104000097
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: 'poster 7 '
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: 'poster 7 '
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4201
+        y: 669
+        width: 36
+        height: 23
+      spriteId: ce0d6677417c9364d87f619d665f0bf2
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 45
+  - layerIndex: 47
+    uuid:
+      value0: 4106165035
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: poster 1
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: poster 1
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4199
+        y: 662
+        width: 16
+        height: 20
+      spriteId: fe03805a749c59f418a8c3732c3b6345
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 45
+  - layerIndex: 48
+    uuid:
+      value0: 214482266
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: poster 2
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: poster 2
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4208
+        y: 650
+        width: 19
+        height: 24
+      spriteId: 3b3a466cf573d354faa0fdfddf352120
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 45
+  - layerIndex: 49
+    uuid:
+      value0: 2943365621
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: poster 3
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: poster 3
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4238
+        y: 661
+        width: 19
+        height: 28
+      spriteId: a9ebeac6a38265645970c714913767a1
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 45
+  - layerIndex: 50
+    uuid:
+      value0: 3702880508
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: poster 4
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: poster 4
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4254
+        y: 658
+        width: 19
+        height: 20
+      spriteId: 79865f738e8a2514c811b1f26f76a85c
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 45
+  - layerIndex: 51
+    uuid:
+      value0: 2136796567
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: poster 5
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: poster 5
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4231
+        y: 650
+        width: 14
+        height: 17
+      spriteId: aaeee907e272dfc43bdd93f7a77ef9b3
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 45
+  - layerIndex: 52
+    uuid:
+      value0: 2540081094
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: poster 6
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: poster 6
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4260
+        y: 641
+        width: 17
+        height: 22
+      spriteId: ea3df4a3b19d66940901114ac8de4267
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 45
+  - layerIndex: 53
+    uuid:
+      value0: 4100441676
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: shade door
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: shade door
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4235
+        y: 638
+        width: 103
+        height: 63
+      spriteId: e958c8cfd0cdf0b4e8f743f7b28706cd
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 43
+  - layerIndex: 54
+    uuid:
+      value0: 1863072073
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: wires on walls
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: wires on walls
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4158
+        y: 624
+        width: 1015
+        height: 131
+      spriteId: fafb68a6d14f1da42bb9fdcfa0dca9eb
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 43
+  - layerIndex: 55
+    uuid:
+      value0: 3976329577
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: door
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: door
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4293
+        y: 630
+        width: 21
+        height: 49
+      spriteId: ad4236b126c29e944817edfd2d43e394
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 43
+  - layerIndex: 56
+    uuid:
+      value0: 2881464398
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 15
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 15
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 5058
+        y: 624
+        width: 39
+        height: 41
+      spriteId: ca86981daa0cbe0498c2aabdeb5fcb66
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 43
+  - layerIndex: 57
+    uuid:
+      value0: 2874485782
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: door konec room
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: door konec room
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 5051
+        y: 620
+        width: 51
+        height: 52
+      spriteId: c6d48a3c363b7cd44a614d7928cca70d
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 43
+  - layerIndex: 58
+    uuid:
+      value0: 1750239633
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: table vozle door
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: table vozle door
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4283
+        y: 662
+        width: 8
+        height: 8
+      spriteId: f86f07cb49ae4864fa9cc0c18a28ef09
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 43
+  - layerIndex: 59
+    uuid:
+      value0: 320946577
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: exit tablet
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: exit tablet
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 5028
+        y: 654
+        width: 24
+        height: 9
+      spriteId: 4716c34feb7967f47a54709acf9de9a5
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 43
+  - layerIndex: 60
+    uuid:
+      value0: 1825392511
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: exit
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: exit
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 5031
+        y: 656
+        width: 19
+        height: 5
+      spriteId: 6b6eded3c42bdc748a4a084f6c55d5a8
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 43
+  - layerIndex: 61
+    uuid:
+      value0: 2664833908
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: ventili
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 43
+  - layerIndex: 62
+    uuid:
+      value0: 2423071207
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 18
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 18
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4985
+        y: 705
+        width: 37
+        height: 34
+      spriteId: b819edf20505c68498d656735f38914b
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 61
+  - layerIndex: 63
+    uuid:
+      value0: 2423071208
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 19
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 19
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4992
+        y: 711
+        width: 18
+        height: 19
+      spriteId: a6d6ea29907b4fc44a8478c8c81964dc
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 61
+  - layerIndex: 64
+    uuid:
+      value0: 2019786688
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 20
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 20
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4946
+        y: 714
+        width: 164
+        height: 45
+      spriteId: 8596a72682c1d8742bd3da52b2dd9fe0
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 61
+  - layerIndex: 65
+    uuid:
+      value0: 2019786689
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 21
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 21
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4980
+        y: 681
+        width: 79
+        height: 58
+      spriteId: 2ee5e13a09d954347a8e93ff396cb6cb
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 61
+  - layerIndex: 66
+    uuid:
+      value0: 2478179864
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 22
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 22
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 5047
+        y: 625
+        width: 128
+        height: 119
+      spriteId: 3737b3a297c5f8b4e97cb8f881f4e96d
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 43
+  - layerIndex: 67
+    uuid:
+      value0: 3330495489
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: prilavok
+    layerFlags: 33
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 42
+  - layerIndex: 68
+    uuid:
+      value0: 213535830
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: prilavok
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: prilavok
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4184
+        y: 619
+        width: 184
+        height: 30
+      spriteId: ac29aec8994b8204fb481c7e91838994
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 67
+  - layerIndex: 69
+    uuid:
+      value0: 149359141
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: back prilavok
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: back prilavok
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4189
+        y: 622
+        width: 173
+        height: 18
+      spriteId: 64824ecd5fdf80a4a85fafe94dc68d73
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 67
+  - layerIndex: 70
+    uuid:
+      value0: 3357519696
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: glass polki niz prilavok
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: glass polki niz prilavok
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4189
+        y: 622
+        width: 173
+        height: 9
+      spriteId: cb5e34a7b8de30c46b300c13146c7c0f
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 67
+  - layerIndex: 71
+    uuid:
+      value0: 2998434075
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: bad nyamiki :(
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: bad nyamiki :(
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4211
+        y: 616
+        width: 144
+        height: 20
+      spriteId: aca6a5cbfac3a444d9d9239bcd8e8339
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 67
+  - layerIndex: 72
+    uuid:
+      value0: 1336637468
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: glass polki verh prilavok
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: glass polki verh prilavok
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4189
+        y: 631
+        width: 173
+        height: 9
+      spriteId: 2a744b2e1af45454fb26602fab9a94b0
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 67
+  - layerIndex: 73
+    uuid:
+      value0: 605030822
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: bad nyamiki verh :(
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: bad nyamiki verh :(
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4191
+        y: 618
+        width: 121
+        height: 22
+      spriteId: b3fa82b21cd0c8044aa41fb108680b25
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 67
+  - layerIndex: 74
+    uuid:
+      value0: 2140395722
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: glass prilavok
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: glass prilavok
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4189
+        y: 622
+        width: 129
+        height: 18
+      spriteId: 705a17e3144186c489767e953013212b
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 67
+  - layerIndex: 75
+    uuid:
+      value0: 3817328974
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: windows
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: windows
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4365
+        y: 651
+        width: 515
+        height: 103
+      spriteId: c7c8cd4c994a7f1469803633fd2f74c3
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 42
+  - layerIndex: 76
+    uuid:
+      value0: 3361447620
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Stoliki
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 42
+  - layerIndex: 77
+    uuid:
+      value0: 3959531089
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: shade under stoliki
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: shade under stoliki
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4536
+        y: 611
+        width: 292
+        height: 14
+      spriteId: 0c750681250ae2e4abea0ae3a7cd02aa
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 76
+  - layerIndex: 78
+    uuid:
+      value0: 1499985364
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: stoliki
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: stoliki
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4539
+        y: 615
+        width: 280
+        height: 37
+      spriteId: b04369adc9aa3294dbb781447199ec70
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 76
+  - layerIndex: 79
+    uuid:
+      value0: 1714647041
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: shade stoliki
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: shade stoliki
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4553
+        y: 614
+        width: 260
+        height: 26
+      spriteId: eb20379dd94944944aeb9072ec7be848
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 76
+  - layerIndex: 80
+    uuid:
+      value0: 230817103
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: glass on floor (prilavok)
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: glass on floor (prilavok)
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4190
+        y: 610
+        width: 180
+        height: 10
+      spriteId: 9583d2f2147cb8c4db746e46bd758d14
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 42
+  - layerIndex: 81
+    uuid:
+      value0: 673579854
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: monitors
+    layerFlags: 33
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 42
+  - layerIndex: 82
+    uuid:
+      value0: 1338187481
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: shadow under mo
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: shadow under mo
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4170
+        y: 671
+        width: 170
+        height: 80
+      spriteId: 6288a37614d5f2e4d9156ccd194c6029
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 81
+  - layerIndex: 83
+    uuid:
+      value0: 1338734100
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: monitors
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: monitors
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4181
+        y: 699
+        width: 138
+        height: 41
+      spriteId: fee15ad9f17a9034da2b5d62009924e1
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 81
+  - layerIndex: 85
+    uuid:
+      value0: 2143594845
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: nyamik machine
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 42
+  - layerIndex: 86
+    uuid:
+      value0: 785806832
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: corpus
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 85
+  - layerIndex: 87
+    uuid:
+      value0: 2510528644
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: base
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: base
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 2703
+        y: 620
+        width: 1478
+        height: 367
+      spriteId: e9533d5e3ef459241a39337e578fa830
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 86
+  - layerIndex: 88
+    uuid:
+      value0: 2338104454
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: back shadow
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: back shadow
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4146
+        y: 636
+        width: 31
+        height: 48
+      spriteId: 07a61ab3a607ed34fab557f634108bb9
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 86
+  - layerIndex: 89
+    uuid:
+      value0: 4235441229
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: pattern
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: pattern
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4142
+        y: 620
+        width: 39
+        height: 68
+      spriteId: afc4b12ddf66f274e98f0dce39b54c46
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 86
+  - layerIndex: 90
+    uuid:
+      value0: 3746838200
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: base render
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: base render
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4142
+        y: 620
+        width: 39
+        height: 68
+      spriteId: 920044b7308e74d4a93725d0c5197544
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 86
+  - layerIndex: 91
+    uuid:
+      value0: 3011233119
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: shitok
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: shitok
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4146
+        y: 623
+        width: 31
+        height: 8
+      spriteId: b3410abbf6266ea4aa33b189f6a2147e
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 86
+  - layerIndex: 92
+    uuid:
+      value0: 3498719863
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: polki
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 85
+  - layerIndex: 93
+    uuid:
+      value0: 1417268475
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: 6 polka
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: 6 polka
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4146
+        y: 640
+        width: 31
+        height: 3
+      spriteId: 206ca859643f30342aee624f48034735
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 92
+  - layerIndex: 94
+    uuid:
+      value0: 3050394001
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: 5 polka Copy
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: 5 polka Copy
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4146
+        y: 647
+        width: 31
+        height: 3
+      spriteId: b2c98154d936b4e47bf99ffabd0f8226
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 92
+  - layerIndex: 95
+    uuid:
+      value0: 2783358960
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: 4 polka Copy
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: 4 polka Copy
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4146
+        y: 654
+        width: 31
+        height: 3
+      spriteId: 0800bfbf7806a9048a58165d7d0ae2d6
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 92
+  - layerIndex: 96
+    uuid:
+      value0: 3348679478
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: wires
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: wires
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4146
+        y: 636
+        width: 30
+        height: 21
+      spriteId: 72ce370f61c0a3c4285e691927ba80f2
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 92
+  - layerIndex: 97
+    uuid:
+      value0: 3132981323
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: 3 polka Copy
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: 3 polka Copy
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4146
+        y: 661
+        width: 31
+        height: 3
+      spriteId: 1490c025786be1c41935cceed892707c
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 92
+  - layerIndex: 98
+    uuid:
+      value0: 1560725899
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: nyamik 2
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: nyamik 2
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4148
+        y: 662
+        width: 29
+        height: 9
+      spriteId: f98a386317f1ac24f81f13aaa7fbf031
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 92
+  - layerIndex: 99
+    uuid:
+      value0: 3169820842
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: 2 polka Copy
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: 2 polka Copy
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4146
+        y: 668
+        width: 31
+        height: 3
+      spriteId: fd74ca678d56588439bc653768f84f38
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 92
+  - layerIndex: 100
+    uuid:
+      value0: 3126809840
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: nyamik 1
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: nyamik 1
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4149
+        y: 669
+        width: 25
+        height: 8
+      spriteId: 31b536ebeaec0be4d8b62912bdebf302
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 92
+  - layerIndex: 101
+    uuid:
+      value0: 3206648077
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: 1 polka Copy
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: 1 polka Copy
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4146
+        y: 675
+        width: 31
+        height: 3
+      spriteId: 7e6f048fff23c3e44a5a1e14d486986c
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 92
+  - layerIndex: 102
+    uuid:
+      value0: 183954195
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 11
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 11
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4160
+        y: 658
+        width: 6
+        height: 20
+      spriteId: 22328283c4c215b459c9d7c6d08bd7df
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 92
+  - layerIndex: 103
+    uuid:
+      value0: 2423560225
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: fonarik (corpus)
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: fonarik (corpus)
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4152
+        y: 682
+        width: 19
+        height: 2
+      spriteId: 7f46e37d87895fd4da1a401d68fa9e89
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 85
+  - layerIndex: 105
+    uuid:
+      value0: 2006535232
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: glass
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: glass
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4145
+        y: 480
+        width: 684
+        height: 205
+      spriteId: 8401b49cffdb9d64da35d5f55ed0c805
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 85
+  - layerIndex: 106
+    uuid:
+      value0: 1377762932
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Columns
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 42
+  - layerIndex: 107
+    uuid:
+      value0: 3495855380
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: columns
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: columns
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4470
+        y: 619
+        width: 477
+        height: 140
+      spriteId: e3356a91c7540ff4fb92ef1398989845
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 106
+  - layerIndex: 108
+    uuid:
+      value0: 654827105
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: treshini on columns
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: treshini on columns
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4470
+        y: 618
+        width: 473
+        height: 142
+      spriteId: ca2cf44e4121be9408a2ce791f377b54
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 106
+  - layerIndex: 109
+    uuid:
+      value0: 3718365780
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: plakati column 1
+    layerFlags: 3
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 106
+  - layerIndex: 110
+    uuid:
+      value0: 4247967278
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: plakat 2
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: plakat 2
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4489
+        y: 698
+        width: 20
+        height: 24
+      spriteId: a5447946e234d0347932a5d646997d2d
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 109
+  - layerIndex: 111
+    uuid:
+      value0: 1519083923
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: plakat 1
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: plakat 1
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4485
+        y: 687
+        width: 13
+        height: 19
+      spriteId: 70c4ea843e973794b8297acc898ee725
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 109
+  - layerIndex: 112
+    uuid:
+      value0: 237152706
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 13
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 13
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4474
+        y: 658
+        width: 17
+        height: 22
+      spriteId: 676b9220fb77a6245b97ad7603ba1d5d
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 109
+  - layerIndex: 113
+    uuid:
+      value0: 2159467007
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 14
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 14
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4474
+        y: 713
+        width: 16
+        height: 20
+      spriteId: 890b7e3242331de4a91cca99e1d61be5
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 109
+  - layerIndex: 114
+    uuid:
+      value0: 1872665097
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: wires on columns
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: wires on columns
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4470
+        y: 622
+        width: 477
+        height: 12
+      spriteId: d6a93fc3a2ed8bd448b33f5c1c0f143e
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 106
+  - layerIndex: 115
+    uuid:
+      value0: 2682923013
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: warning lamp
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: warning lamp
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4487
+        y: 740
+        width: 442
+        height: 12
+      spriteId: 5cead41392587df44851eaa75834f158
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 106
+  - layerIndex: 116
+    uuid:
+      value0: 4030295628
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: red light
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: red light
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4480
+        y: 733
+        width: 457
+        height: 27
+      spriteId: 342c6aec45162bb41a6a17d031618943
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 106
+  - layerIndex: 117
+    uuid:
+      value0: 734340114
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: tv1
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: tv1
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4943
+        y: 618
+        width: 28
+        height: 19
+      spriteId: 346fe536fc1f69743b12f59eb8bc456d
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 42
+  - layerIndex: 118
+    uuid:
+      value0: 567976501
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 16
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 16
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4925
+        y: 615
+        width: 24
+        height: 17
+      spriteId: 7ea818d579237c24dbb1662ea94f878c
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 42
+  - layerIndex: 119
+    uuid:
+      value0: 567976502
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 17
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 17
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4947
+        y: 635
+        width: 20
+        height: 13
+      spriteId: 2ba1f23eb6696184fbe2b83bff977fad
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 42
+  - layerIndex: 120
+    uuid:
+      value0: 2753006034
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 17_1
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 17_1
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4946
+        y: 648
+        width: 19
+        height: 14
+      spriteId: 5439c4222ad8f4e45bbd4510afd6132d
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 42
+  - layerIndex: 121
+    uuid:
+      value0: 924471901
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: potolok
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: potolok
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4136
+        y: 754
+        width: 1037
+        height: 13
+      spriteId: 862f283ab94903d45b09facd5dac3202
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 36
+  - layerIndex: 122
+    uuid:
+      value0: 3723185460
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: First plan
+    layerFlags: 3
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 36
+  - layerIndex: 123
+    uuid:
+      value0: 4075893076
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: wires (no razmitie)
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: wires (no razmitie)
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4133
+        y: 698
+        width: 1046
+        height: 74
+      spriteId: 5f2c5706087df5549b3a827e8a60c918
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 122
+  - layerIndex: 125
+    uuid:
+      value0: 2270468192
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: wires razmitie
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: wires razmitie
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4128
+        y: 694
+        width: 1057
+        height: 81
+      spriteId: bc4d8940d99bac640b3d9097cf2c6857
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 122
+  - layerIndex: 127
+    uuid:
+      value0: 4283679629
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Solid
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: -1
+  - layerIndex: 128
+    uuid:
+      value0: 3287690303
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Korridor after caffeteri
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 127
+  - layerIndex: 129
+    uuid:
+      value0: 3930595386
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 25
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 25
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 5186
+        y: 607
+        width: 1035
+        height: 155
+      spriteId: 2ddbd54d6d7284e42a3a4a6ec1fec5cb
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 128
+  - layerIndex: 135
+    uuid:
+      value0: 3928144794
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: bricks wall
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: bricks wall
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 5185
+        y: 621
+        width: 682
+        height: 23
+      spriteId: 01a66d3cb392fbd4a85f2149ff636067
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 128
+  - layerIndex: 138
+    uuid:
+      value0: 2176397321
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: floor and potolok
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: floor and potolok
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4137
+        y: 604
+        width: 1036
+        height: 160
+      spriteId: 6995641e0d079d54ca0538903fcbd040
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 127
+  - layerIndex: 139
+    uuid:
+      value0: 4067311664
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: floor
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: floor
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4136
+        y: 604
+        width: 1047
+        height: 20
+      spriteId: 816feda4354e4e545bcdcb1237f37f05
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 127
+  - layerIndex: 140
+    uuid:
+      value0: 3579282032
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: tv on ground
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 127
+  - layerIndex: 141
+    uuid:
+      value0: 1535858682
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: tv1
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: tv1
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4865
+        y: 611
+        width: 34
+        height: 23
+      spriteId: 125f14d8efad43349bfa875989796470
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 140
+  - layerIndex: 142
+    uuid:
+      value0: 2921346175
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 16
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 16
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4862
+        y: 629
+        width: 29
+        height: 23
+      spriteId: 404fd0838fde0cd4e8c97e4307c97efc
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 140
+  - layerIndex: 143
+    uuid:
+      value0: 2921346174
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 17
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 17
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4860
+        y: 609
+        width: 22
+        height: 15
+      spriteId: 29ad18c43d33c384faf5f9bb49cbd0fd
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 140
+  - layerIndex: 145
+    uuid:
+      value0: 1049170941
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Caffeteri
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: -1
+  - layerIndex: 147
+    uuid:
+      value0: 2313952966
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Layer 5
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Layer 5
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4583
+        y: 824
+        width: 900
+        height: 154
+      spriteId: 67943840336863f4eb8db27bb48f7373
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 145
+  - layerIndex: 149
+    uuid:
+      value0: 742895434
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Secret room 1
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: -1
+  - layerIndex: 150
+    uuid:
+      value0: 785527640
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: back
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: back
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4289
+        y: 864
+        width: 151
+        height: 107
+      spriteId: 9f5865f51b96bc640b1b00f1ab4910e2
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 149
+  - layerIndex: 152
+    uuid:
+      value0: 275476651
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: floor
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: floor
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4289
+        y: 864
+        width: 151
+        height: 6
+      spriteId: df3ce7ff40b3e5348abdda82d60e7b6c
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 149
+  - layerIndex: 153
+    uuid:
+      value0: 1941484682
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: '
+
+      ventilation grille'
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: '
+
+        ventilation grille'
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4317
+        y: 869
+        width: 35
+        height: 34
+      spriteId: 1c8bd95e6269d9944b2763304f0430fc
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 149
+  - layerIndex: 155
+    uuid:
+      value0: 3594964665
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: eyes
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: eyes
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4289
+        y: 870
+        width: 133
+        height: 84
+      spriteId: babbb786b5aa64042ab89393aaf206b8
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 149
+  - layerIndex: 157
+    uuid:
+      value0: 3442002619
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: furniture
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 149
+  - layerIndex: 158
+    uuid:
+      value0: 1119335139
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: matrass
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: matrass
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4401
+        y: 869
+        width: 38
+        height: 5
+      spriteId: ce7f445a3443ca84da3c0406f70e264a
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 157
+  - layerIndex: 159
+    uuid:
+      value0: 3046338836
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: table
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: table
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4356
+        y: 868
+        width: 42
+        height: 18
+      spriteId: 055ffb3cb07d277499e7006460fa729d
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 157
+  - layerIndex: 160
+    uuid:
+      value0: 2932467811
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: monitor on table
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: monitor on table
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4362
+        y: 886
+        width: 16
+        height: 16
+      spriteId: 038b7145780916b4b90718acc717754c
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 157
+  - layerIndex: 161
+    uuid:
+      value0: 3869366061
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: wires on table
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: wires on table
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4360
+        y: 867
+        width: 23
+        height: 36
+      spriteId: 6012ee7573b32724c8fe9de16385fafe
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 157
+  - layerIndex: 162
+    uuid:
+      value0: 3448341436
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: light (palka)
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: light (palka)
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4384
+        y: 886
+        width: 6
+        height: 13
+      spriteId: 0a2f76c272f41be40bdb85b391981e7d
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 157
+  - layerIndex: 163
+    uuid:
+      value0: 3056585700
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: lampochka
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: lampochka
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4383
+        y: 897
+        width: 5
+        height: 5
+      spriteId: 9f7c9b906755381448b038e28424b350
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 157
+  - layerIndex: 164
+    uuid:
+      value0: 2239368017
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: papers
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: papers
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4335
+        y: 867
+        width: 103
+        height: 38
+      spriteId: c3a3467d710fb384bb846ad2253f77f1
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 157
+  - layerIndex: 165
+    uuid:
+      value0: 1390489285
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: papers BRING IT PERED PLAYER
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: papers BRING IT PERED PLAYER
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4361
+        y: 865
+        width: 30
+        height: 14
+      spriteId: 1305ce352214670448f3cb3e337e2ae1
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 157
+  - layerIndex: 166
+    uuid:
+      value0: 3618257359
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: light ref
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: light ref
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4360
+        y: 873
+        width: 51
+        height: 51
+      spriteId: 5dc2239b1cd7b4f4591f34d27396f43a
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 157
+  - layerIndex: 167
+    uuid:
+      value0: 3203576498
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: '
+
+      wires'
+    layerFlags: 35
+    layerType: 1
+    blendMode: 0
+    cells: []
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 149
+  - layerIndex: 168
+    uuid:
+      value0: 2377875875
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: wires 3 layer
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: wires 3 layer
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4289
+        y: 900
+        width: 154
+        height: 73
+      spriteId: b44501844af26974680cffe2d8b342d7
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 167
+  - layerIndex: 169
+    uuid:
+      value0: 2377909636
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: wires 2 layer
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: wires 2 layer
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4287
+        y: 909
+        width: 154
+        height: 64
+      spriteId: 4c09d5474f6774e4d8128ffdd85a14f4
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 167
+  - layerIndex: 170
+    uuid:
+      value0: 2378087009
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: wires 1 layer
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: wires 1 layer
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4292
+        y: 899
+        width: 149
+        height: 74
+      spriteId: fe59a204c8602184c93c559ec22f5d4c
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 167
+  - layerIndex: 171
+    uuid:
+      value0: 3823477239
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: monitor
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: monitor
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4291
+        y: 872
+        width: 150
+        height: 101
+      spriteId: a93d474d6c9c119429b510a930238724
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 149
+  - layerIndex: 173
+    uuid:
+      value0: 1736350225
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: wall right
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: wall right
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4439
+        y: 864
+        width: 7
+        height: 113
+      spriteId: 7cade341952360b4c9a010ff1b118132
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 149
+  - layerIndex: 174
+    uuid:
+      value0: 3871133864
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: wall left
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: wall left
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4283
+        y: 901
+        width: 7
+        height: 76
+      spriteId: 2bfd1d7d2271f8947bb1012378529e63
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 149
+  - layerIndex: 175
+    uuid:
+      value0: 4083376830
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: potolok and shadow
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: potolok and shadow
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4289
+        y: 971
+        width: 151
+        height: 7
+      spriteId: 61afaa335d5d57b4392de4b2411abc27
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 149
+  - layerIndex: 176
+    uuid:
+      value0: 3541268039
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: potolok
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: potolok
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 4289
+        y: 971
+        width: 151
+        height: 5
+      spriteId: bf64c0b0dc0d7bc4c84f7c93d3799d59
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: 149
+  - layerIndex: 179
+    uuid:
+      value0: 3068683568
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: 0
+    name: Inu
+    layerFlags: 3
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Inu
+      frameIndex: 0
+      additiveSortOrder: 0
+      cellRect:
+        x: 346
+        y: 361
+        width: 27
+        height: 38
+      spriteId: 3d3bc69852027c14f90fc0327ce26a28
+    linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
+    parentIndex: -1
+  tileSets: []
+  platformSettings: []
+  generatePhysicsShape: 0
+  secondarySpriteTextures: []
+  previousTextureSize: {x: 8192, y: 4096}
+  canvasSize: {x: 6270, y: 1488}

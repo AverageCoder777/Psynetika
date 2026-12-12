@@ -1,0 +1,21 @@
+{
+  "name": "Psynetika.AsepriteLocationImporter.Editor",
+  "rootNamespace": "Psynetika.AsepriteLocationImporter",
+  "references": [
+    "UnityEditor",
+    "UnityEngine",
+    "UnityEngine.UI",
+    "Unity.2D.Aseprite",
+    "Unity.2D.Aseprite.Editor",
+    "Psynetika.AsepriteLocationImporter.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": []
+}

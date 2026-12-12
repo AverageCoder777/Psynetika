@@ -71,6 +71,7 @@ MonoBehaviour:
       - rid: 528789719930372291
       - rid: 528789719930372292
       - rid: 528789719930372293
+      - rid: 7557166674226970624
     m_RuntimeSettings:
       m_List: []
   m_AssetVersion: 11
@@ -206,6 +207,10 @@ MonoBehaviour:
       data:
         m_Version: 0
         m_IncludeTerrainShaders: 1
+    - rid: 7557166674226970624
+      type: {class: AlphaUpscaler/RuntimeResources, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
+      data:
+        m_AlphaUpscaleCS: {fileID: 7200000, guid: f10c23179af641eea368ee165b2e97cf, type: 3}
     - rid: 7752762179098771456
       type: {class: UniversalRenderPipelineRuntimeTextures, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.Runtime}
       data:

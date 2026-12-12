@@ -1,0 +1,14 @@
+{
+  "name": "Psynetika.AsepriteLocationImporter.Runtime",
+  "rootNamespace": "Psynetika.AsepriteLocationImporter",
+  "references": [
+    "UnityEngine"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": []
+}
